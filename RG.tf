@@ -15,3 +15,8 @@ resource "azurerm_resource_group" "rggit" {
   name     = "git1"
   location = "central india"
 }
+
+resource "azurerm_resource_group" "rggitsecon" {
+  name     = "git2secondary"
+  location = "central india"
+}
